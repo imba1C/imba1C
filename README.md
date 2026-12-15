@@ -8,12 +8,12 @@
 ## 🇷🇺 Русский
 
 ### 🚀 Обо мне
-**Senior Fullstack-разработчик** с опытом более 10 лет в проектировании и реализации корпоративных информационных систем (Enterprise).  
+**Senior разработчик** с опытом более 10 лет в проектировании и реализации корпоративных информационных систем (Enterprise).  
 Специализируюсь на высоконагруженных интеграциях и бесшовном встраивании экосистемы 1С в современное веб-сервисное окружение. Владею полным циклом разработки и применяю лучшие практики архитектуры и DevOps для создания качественных и масштабируемых решений. Активно использую AI-assisted методики для достижения минимального time-to-market на проектах любой сложности.
 
 ### 🛠 Технологический стек
 - 💠 **Экосистема 1С:** 1С:ERP, 1С:УНФ, 1С:УТ, 1С:БП, 1С:КД 2.0, БСП, OneScript, Vanessa Automation
-- ⚙️ **Backend & DevOps:** MS SQL, Git, CI/CD, SonarQube (BSL Lang Server), Grafana (Clickhouse, PS SQL), Podman
+- ⚙️ **Backend & DevOps:** MS SQL, Git, CI/CD, SonarQube (BSL Lang Server), Podman
 - 🔌 **Интеграция:** REST/SOAP, RabbitMQ, микросервисы, FTP, ADOdb, JSON/XML
 - 🚀 **Оптимизация:** SQL Profiler, APDEX, оптимизация запросов, RLS, настройка кластера 1С
 - 🤖 **AI & Автоматизация:** Разработка с поддержкой AI, скрипты на Python (парсинг, QR-коды, автодокументирование), веб-прототипирование
@@ -40,12 +40,12 @@
 ## 🇬🇧 English
 
 ### 🚀 About Me
-**Senior Fullstack Developer** with 10+ years of experience in designing and implementing enterprise information systems.  
+**Senior Developer** with 10+ years of experience in designing and implementing enterprise information systems.  
 I specialize in high-load integrations and seamless embedding of the 1C ecosystem into modern web-service environments. I master the complete development lifecycle and apply architectural and DevOps best practices to ensure high-quality, scalable solutions. I actively use AI-assisted methodologies to achieve minimal time-to-market for projects of any complexity.
 
 ### 🛠 Tech Stack
 - 💠 **1C Ecosystem:** 1C:ERP, 1C:UNF, 1C:UT, 1C:BP, 1C:KD 2.0, BSP, OneScript, Vanessa Automation
-- ⚙️ **Backend & DevOps:** MS SQL, Git, CI/CD, SonarQube (BSL Lang Server), Grafana (Clickhouse, PS SQL), Podman
+- ⚙️ **Backend & DevOps:** MS SQL, Git, CI/CD, SonarQube (BSL Lang Server), Podman
 - 🔌 **Integration:** REST/SOAP, RabbitMQ, microservices, FTP, ADOdb, JSON/XML
 - 🚀 **Optimization:** SQL Profiler, APDEX, query optimization, RLS, 1C cluster tuning
 - 🤖 **AI & Automation:** AI-assisted development, Python scripting (parsing, QR-codes, auto-documentation), web prototyping
